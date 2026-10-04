@@ -2,7 +2,7 @@
 /**
  * Plugin Name: BackBurner Post Archiver
  * Description: Automatically moves old content out of active circulation (homepage, category/tag archives, search, RSS) after a configurable age, without deleting anything or breaking any URL. Archived posts keep working for anyone with a direct link or existing search ranking; they just stop appearing in "latest" listings.
- * Version: 1.0.7
+ * Version: 1.0.8
  * Author: TechyGeeksHome
  * Author URI: https://techygeekshome.info
  * License: GPLv2 or later
@@ -377,6 +377,12 @@ if ( ! function_exists( 'tghhub_render_landing_page' ) ) {
 				'name'        => __( 'SoundGeek', 'backburner-post-archiver' ),
 				'description' => __( 'Clean up a recording: background noise, mains hum and levels, on your own machine.', 'backburner-post-archiver' ),
 				'url'         => 'https://techygeekshome.info/soundgeek/',
+				'cta'         => __( 'View / Download', 'backburner-post-archiver' ),
+			),
+			array(
+				'name'        => __( 'LingoGeek', 'backburner-post-archiver' ),
+				'description' => __( 'Translate Word documents, PDFs and subtitle files offline, keeping the layout.', 'backburner-post-archiver' ),
+				'url'         => 'https://techygeekshome.info/lingogeek/',
 				'cta'         => __( 'View / Download', 'backburner-post-archiver' ),
 			),
 			array(
