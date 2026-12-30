@@ -9,7 +9,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/Backburner-Post-Archiver?label=version&color=4c9bff)](https://github.com/techygeekshome/Backburner-Post-Archiver/releases)
 [![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-0073d4)](https://wordpress.org/plugins/backburner-post-archiver/)
 [![License](https://img.shields.io/badge/License-GPL--2.0--or--later-blue)](LICENSE)
-[![Made_by_TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made_by_TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=backburner-post-archiver)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Features](#-what-it-does) · [Installation](#-installation) · [FAQ](#-frequently-asked-questions) · [License](#-license)
@@ -69,7 +69,7 @@ This repository mirrors the plugin's WordPress.org SVN layout — the current re
 
 ## 🐛 Support
 
-Found a bug or have a feature request? Use the [WordPress.org support forum](https://wordpress.org/support/plugin/backburner-post-archiver/) or [get in touch](https://techygeekshome.info/contact/).
+Found a bug or have a feature request? Use the [WordPress.org support forum](https://wordpress.org/support/plugin/backburner-post-archiver/) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=backburner-post-archiver).
 
 ## 📄 License
 
@@ -81,8 +81,8 @@ BackBurner Post Archiver is free software under the **GNU General Public License
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=backburner-post-archiver)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Facebook](https://www.facebook.com/techygeeks.home) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=backburner-post-archiver) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Facebook](https://www.facebook.com/techygeeks.home) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
